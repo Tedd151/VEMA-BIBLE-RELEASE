@@ -1,3 +1,8 @@
+<img width="1873" height="1067" alt="Pasted image" src="https://github.com/user-attachments/assets/e3eb9a47-6afb-4d41-8239-9b779ffc11bd" />
+<img width="1871" height="1069" alt="Pasted image (4)" src="https://github.com/user-attachments/assets/ce2f5f03-fd10-408e-a7fb-f9dfa9368d40" />
+<img width="1877" height="1071" alt="Pasted image (2)" src="https://github.com/user-attachments/assets/7964e496-7bd1-4e42-94d3-187665360a48" />
+
+
 # 📖 Vema Bible `v1.0.0`
 
 **An offline-first, distraction-free Bible study desktop workspace.**
