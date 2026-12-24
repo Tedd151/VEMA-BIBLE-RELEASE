@@ -115,7 +115,7 @@ chmod +x vema-1.1.2-linux-x86_64.AppImage
 ## Support and Feedback
 
 - **Support Vema Bible:** [Become a supporter on Gumroad](https://vemabible.gumroad.com/l/jllxh)
-- **Video Tutorials:** [Watch walkthroughs on YouTube (@anazaovoice)](https://www.youtube.com/@anazaovoice)
+- **Video Tutorials:** [Watch walkthroughs on YouTube (@VemaBible)](https://www.youtube.com/@VemaBible)
 - **Email:** [vemasupport@gmail.com](mailto:vemasupport@gmail.com) *(or inside the app via `Ctrl` + `K` → Report a bug / Contact developer)*
 - **Issue Tracker:** [Open an issue on GitHub](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/issues) for installation or runtime problems
 
