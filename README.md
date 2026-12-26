@@ -7,8 +7,8 @@
 *Formerly known as Memra* · Built with Flutter, Dart & SQLite FTS5
 
 <p>
-  <a href="https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/tag/v1.1.2">
-    <img src="https://img.shields.io/badge/release-v1.1.2-6D28D9?style=for-the-badge" alt="Release v1.1.2" />
+  <a href="https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/tag/v1.2.0">
+    <img src="https://img.shields.io/badge/release-v1.2.0-6D28D9?style=for-the-badge" alt="Release v1.2.0" />
   </a>
   <a href="https://apps.microsoft.com/detail/9ppblxb5wzzr?ocid=webpdpshare">
     <img src="https://img.shields.io/badge/Windows-Microsoft_Store-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows on Microsoft Store" />
@@ -40,9 +40,9 @@
 | Platform | Package / Store | Architecture | Download |
 | :--- | :--- | :--- | :--- |
 | **Windows** | Microsoft Store | Windows 10/11 | [Get on Microsoft Store](https://apps.microsoft.com/detail/9ppblxb5wzzr?ocid=webpdpshare) |
-| **Linux (AppImage)** | Portable executable | `x86_64` | [vema-1.1.2-linux-x86_64.AppImage](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.1.2/vema-1.1.2-linux-x86_64.AppImage) *(21.1 MiB)* |
-| **Linux (Debian / Ubuntu)** | `.deb` package | `x86_64` | [vema-1.1.2-linux-x86_64.deb](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.1.2/vema-1.1.2-linux-x86_64.deb) *(17.8 MiB)* |
-| **Linux (Fedora / RHEL)** | `.rpm` package | `x86_64` | [vema-1.1.2-linux-x86_64.rpm](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.1.2/vema-1.1.2-linux-x86_64.rpm) *(22.5 MiB)* |
+| **Linux (AppImage)** | Portable executable | `x86_64` | [vema-1.2.0-linux-x86_64.AppImage](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.AppImage) *(21.2 MiB)* |
+| **Linux (Debian / Ubuntu)** | `.deb` package | `x86_64` | [vema-1.2.0-linux-x86_64.deb](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.deb) *(18.0 MiB)* |
+| **Linux (Fedora / RHEL)** | `.rpm` package | `x86_64` | [vema-1.2.0-linux-x86_64.rpm](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.rpm) *(22.6 MiB)* |
 | **macOS** | — | — | *Planned* |
 | **Android** | — | — | *Planned* |
 
@@ -53,27 +53,27 @@ Download the package for your distribution from the table above, then run the ma
 **Debian / Ubuntu (`.deb`)**
 
 ```bash
-sudo apt install ./vema-1.1.2-linux-x86_64.deb
+sudo apt install ./vema-1.2.0-linux-x86_64.deb
 ```
 
 **Fedora / RHEL (`.rpm`)**
 
 ```bash
-sudo dnf install ./vema-1.1.2-linux-x86_64.rpm
+sudo dnf install ./vema-1.2.0-linux-x86_64.rpm
 ```
 
 **Any Linux distribution (`.AppImage`)**
 
 ```bash
-chmod +x vema-1.1.2-linux-x86_64.AppImage
-./vema-1.1.2-linux-x86_64.AppImage
+chmod +x vema-1.2.0-linux-x86_64.AppImage
+./vema-1.2.0-linux-x86_64.AppImage
 ```
 
 > [!TIP]
 > **AppImage FUSE fallback:** If the `.AppImage` fails to launch with a `libfuse.so.2` or FUSE error (common on newer Ubuntu/Debian releases or minimal systems), run it directly without FUSE:
 >
 > ```bash
-> ./vema-1.1.2-linux-x86_64.AppImage --appimage-extract-and-run
+> ./vema-1.2.0-linux-x86_64.AppImage --appimage-extract-and-run
 > ```
 >
 > Alternatively, install FUSE 2 (`sudo apt install libfuse2t64` on Ubuntu 24.04+, or `sudo apt install libfuse2` on older Debian/Ubuntu releases).
