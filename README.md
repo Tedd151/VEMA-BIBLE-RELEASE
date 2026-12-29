@@ -108,6 +108,8 @@ Requires **Android 7.0 (API 24) or newer**.
 
 ## Screenshots
 
+### Desktop
+
 <p align="center">
   <img width="1873" height="1067" alt="Pasted image" src="https://github.com/user-attachments/assets/e3eb9a47-6afb-4d41-8239-9b779ffc11bd" />
 </p>
@@ -116,6 +118,16 @@ Requires **Android 7.0 (API 24) or newer**.
 </p>
 <p align="center">
   <img width="1877" height="1071" alt="Pasted image (2)" src="https://github.com/user-attachments/assets/7964e496-7bd1-4e42-94d3-187665360a48" />
+</p>
+
+### Android (Public Beta)
+
+<p align="center">
+  <img width="260" alt="Vema Android Bible reader showing Romans 8" src="https://raw.githubusercontent.com/Tedd151/VEMA-BIBLE-RELEASE/main/assets/screenshots/android/android-reader-romans8.jpg" />
+  &nbsp;&nbsp;
+  <img width="260" alt="Vema Android Network Rope map view for scapegoat" src="https://raw.githubusercontent.com/Tedd151/VEMA-BIBLE-RELEASE/main/assets/screenshots/android/android-network-rope-map.png" />
+  &nbsp;&nbsp;
+  <img width="260" alt="Vema Android Search showing Leviticus 16:2" src="https://raw.githubusercontent.com/Tedd151/VEMA-BIBLE-RELEASE/main/assets/screenshots/android/android-search-leviticus.png" />
 </p>
 
 ## Key Features
