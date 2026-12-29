@@ -13,6 +13,9 @@
   <a href="https://apps.microsoft.com/detail/9ppblxb5wzzr?ocid=webpdpshare">
     <img src="https://img.shields.io/badge/Windows-Microsoft_Store-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows on Microsoft Store" />
   </a>
+  <a href="https://snapcraft.io/vema-bible">
+    <img src="https://img.shields.io/badge/Linux-Snap_Store-82BEA0?style=for-the-badge&logo=snapcraft&logoColor=white" alt="Linux on Snap Store" />
+  </a>
   <a href="#linux-installation">
     <img src="https://img.shields.io/badge/Linux-x86__64-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux x86_64" />
   </a>
@@ -44,6 +47,7 @@
 | Platform | Package / Store | Architecture | Download |
 | :--- | :--- | :--- | :--- |
 | **Windows** | Microsoft Store | Windows 10/11 | [Get on Microsoft Store](https://apps.microsoft.com/detail/9ppblxb5wzzr?ocid=webpdpshare) |
+| **Linux (Snap Store)** | Snap package | `x86_64` | [Get on Snap Store](https://snapcraft.io/vema-bible) |
 | **Linux (AppImage)** | Portable executable | `x86_64` | [vema-1.2.0-linux-x86_64.AppImage](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.AppImage) *(21.2 MiB)* |
 | **Linux (Debian / Ubuntu)** | `.deb` package | `x86_64` | [vema-1.2.0-linux-x86_64.deb](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.deb) *(18.0 MiB)* |
 | **Linux (Fedora / RHEL)** | `.rpm` package | `x86_64` | [vema-1.2.0-linux-x86_64.rpm](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.rpm) *(22.6 MiB)* |
@@ -56,6 +60,12 @@
 ## Linux Installation
 
 Download the package for your distribution from the table above, then run the matching commands in the folder where it was saved:
+
+**Snap Store**
+
+```bash
+sudo snap install vema-bible
+```
 
 **Debian / Ubuntu (`.deb`)**
 
