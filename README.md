@@ -2,7 +2,7 @@
 
 # Vema Bible
 
-**An offline-first, distraction-free Bible study desktop workspace.**
+**An offline-first, distraction-free Bible study workspace for desktop and Android.**
 
 *Formerly known as Memra* · Built with Flutter, Dart & SQLite FTS5
 
@@ -16,12 +16,16 @@
   <a href="#linux-installation">
     <img src="https://img.shields.io/badge/Linux-x86__64-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux x86_64" />
   </a>
+  <a href="#android-installation-public-beta">
+    <img src="https://img.shields.io/badge/Android-Public_Beta-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android Public Beta" />
+  </a>
   <img src="https://img.shields.io/badge/Offline--First-SQLite_FTS5-2E7D32?style=for-the-badge" alt="Offline-First" />
 </p>
 
 <p>
   <a href="#downloads">Downloads</a> ·
   <a href="#linux-installation">Linux Install</a> ·
+  <a href="#android-installation-public-beta">Android Install</a> ·
   <a href="#screenshots">Screenshots</a> ·
   <a href="#key-features">Features</a> ·
   <a href="#keyboard-shortcuts">Shortcuts</a> ·
@@ -43,8 +47,11 @@
 | **Linux (AppImage)** | Portable executable | `x86_64` | [vema-1.2.0-linux-x86_64.AppImage](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.AppImage) *(21.2 MiB)* |
 | **Linux (Debian / Ubuntu)** | `.deb` package | `x86_64` | [vema-1.2.0-linux-x86_64.deb](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.deb) *(18.0 MiB)* |
 | **Linux (Fedora / RHEL)** | `.rpm` package | `x86_64` | [vema-1.2.0-linux-x86_64.rpm](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0/vema-1.2.0-linux-x86_64.rpm) *(22.6 MiB)* |
+| **Android (Recommended)** | Signed APK *(Public Beta)* | `arm64-v8a` | [vema-1.2.0-android-arm64-v8a.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-arm64-v8a.apk) *(61.3 MB)* |
+| **Android (32-bit)** | Signed APK *(Public Beta)* | `armeabi-v7a` | [vema-1.2.0-android-armeabi-v7a.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-armeabi-v7a.apk) *(59.1 MB)* |
+| **Android (x86_64)** | Signed APK *(Public Beta)* | `x86_64` | [vema-1.2.0-android-x86_64.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-x86_64.apk) *(62.6 MB)* |
+| **Android (Universal)** | Signed APK *(Public Beta)* | All ABIs | [vema-1.2.0-android-universal.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-universal.apk) *(116.2 MB)* |
 | **macOS** | — | — | *Planned* |
-| **Android** | — | — | *Planned* |
 
 ## Linux Installation
 
@@ -78,6 +85,17 @@ chmod +x vema-1.2.0-linux-x86_64.AppImage
 >
 > Alternatively, install FUSE 2 (`sudo apt install libfuse2t64` on Ubuntu 24.04+, or `sudo apt install libfuse2` on older Debian/Ubuntu releases).
 
+## Android Installation (Public Beta)
+
+Requires **Android 7.0 (API 24) or newer**.
+
+1. Download **`vema-1.2.0-android-arm64-v8a.apk`** *(recommended for modern phones such as Samsung Galaxy, Pixel, and OnePlus; use `armeabi-v7a` for older 32-bit devices or `universal` if unsure)*.
+2. Open the downloaded `.apk` file on your phone. If prompted, allow **Install unknown apps** for your browser or file manager.
+3. Optional checksum verification: download [SHA256SUMS-android.txt](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/SHA256SUMS-android.txt) and run `sha256sum -c SHA256SUMS-android.txt`.
+
+> [!NOTE]
+> **Release Signing:** All Android APKs are signed with the official Vema release key (`SHA-256: f8b7455071472812efcb080e6bbbc05532a9ee97916a9278ac66d1fd3d4e36b9`) so future updates install in place without losing local notes, highlights, or ropes. If you previously installed a debug test build, uninstall it once before installing the public beta.
+
 ## Screenshots
 
 <p align="center">
@@ -92,13 +110,13 @@ chmod +x vema-1.2.0-linux-x86_64.AppImage
 
 ## Key Features
 
-- **Offline-First & Distraction-Free:** Ships with **KJV** ready offline—zero ads and zero trackers. Download additional translations (`KJV+`, `Webster`, `YLT`, `Swahili Toleo Wazi Neno`), lexicons, and cross-references inside **Settings → Modules**.
-- **Multi-Pane Reading Modes:** Switch seamlessly between **Read**, **Split**, **Parallel**, and **Compare** (with optional word-level diff highlighting).
+- **Offline-First & Distraction-Free:** Ships with **KJV** (plus **KJV+** & **Strong's** on Android) ready offline—zero ads and zero trackers. Download additional translations (`KJV+`, `Webster`, `YLT`, `Swahili Toleo Wazi Neno`), lexicons, and cross-references inside **Settings → Modules / Downloads management**.
+- **Multi-Pane Reading Modes (Desktop) & Go Deeper (Android):** Switch seamlessly between **Read**, **Split**, **Parallel**, and **Compare** (with optional word-level diff highlighting) on desktop, or open the **Go Deeper** workspace, live **`Aa`** display sheet, and inline Strong's (`S`) mode on Android.
 - **Strong's Concordance & Lexicons:** Click any tagged word in `KJV+` to inspect **Strong's**, **Thayer's**, **Brown-Driver-Briggs (BDB)**, **Mounce**, or **Hitchcock's Bible Names**, including ranked concordance renderings.
-- **Cross-References:** Vote-ranked **OpenBible.info** cross-references filterable by testament and minimum votes.
+- **Cross-References:** Vote-ranked **OpenBible.info** cross-references filterable by testament and minimum votes, plus ephemeral cross-reference playback on Android.
 - **Ropes (Passage Mapping):** Build named, color-coded **Sequence** (step-by-step reading order) and **Network** (visual canvas with draggable cards and labeled arrows) verse collections.
 - **Notes & Word-Level Highlights:** Write verse- or chapter-level notes, highlight individual words across four color slots, filter/sort/search your notes, and export to **Markdown**, **JSON**, or full **`.vema` backups**.
-- **Supporter Perks:** Core study features are free offline. Supporters help fund ongoing development (including planned macOS and Android releases) and unlock **Cloud Sync**, **Obsidian** & **Night Watch** built-in themes, and the **Custom Theme Editor** with live WCAG contrast checks.
+- **Supporter Perks:** Core study features are free offline. Supporters help fund ongoing development (including planned macOS releases) and unlock **Cloud Sync**, **Obsidian** & **Night Watch** built-in themes, and the **Custom Theme Editor** with live WCAG contrast checks.
 
 ## Keyboard Shortcuts
 
