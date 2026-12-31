@@ -7,8 +7,8 @@
 *Formerly known as Memra* · Built with Flutter, Dart & SQLite FTS5
 
 <p>
-  <a href="https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/tag/v1.2.4">
-    <img src="https://img.shields.io/badge/release-v1.2.4-6D28D9?style=for-the-badge" alt="Release v1.2.4" />
+  <a href="https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/tag/v1.2.5">
+    <img src="https://img.shields.io/badge/release-v1.2.5-6D28D9?style=for-the-badge" alt="Release v1.2.5" />
   </a>
   <a href="https://apps.microsoft.com/detail/9ppblxb5wzzr?ocid=webpdpshare">
     <img src="https://img.shields.io/badge/Windows-Microsoft_Store-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows on Microsoft Store" />
@@ -47,10 +47,10 @@
 | Platform | Package / Store | Architecture | Download |
 | :--- | :--- | :--- | :--- |
 | **Windows** | Microsoft Store | Windows 10/11 | [Get on Microsoft Store](https://apps.microsoft.com/detail/9ppblxb5wzzr?ocid=webpdpshare) |
-| **Linux (Snap Store)** | Snap package | `x86_64` | [Get on Snap Store](https://snapcraft.io/vema-bible) |
-| **Linux (AppImage)** | Portable executable | `x86_64` | [vema-1.2.4-linux-x86_64.AppImage](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.4/vema-1.2.4-linux-x86_64.AppImage) *(21.2 MiB)* |
-| **Linux (Debian / Ubuntu)** | `.deb` package | `x86_64` | [vema-1.2.4-linux-x86_64.deb](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.4/vema-1.2.4-linux-x86_64.deb) *(18.1 MiB)* |
-| **Linux (Fedora / RHEL)** | `.rpm` package | `x86_64` | [vema-1.2.4-linux-x86_64.rpm](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.4/vema-1.2.4-linux-x86_64.rpm) *(22.7 MiB)* |
+| **Linux (Snap Store)** | Snap package (`stable`, Rev 6) | `x86_64` | [Get on Snap Store](https://snapcraft.io/vema-bible) |
+| **Linux (AppImage)** | Portable executable | `x86_64` | [vema-1.2.5-linux-x86_64.AppImage](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.5/vema-1.2.5-linux-x86_64.AppImage) *(21.2 MiB)* |
+| **Linux (Debian / Ubuntu)** | `.deb` package | `x86_64` | [vema-1.2.5-linux-x86_64.deb](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.5/vema-1.2.5-linux-x86_64.deb) *(18.1 MiB)* |
+| **Linux (Fedora / RHEL)** | `.rpm` package | `x86_64` | [vema-1.2.5-linux-x86_64.rpm](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.5/vema-1.2.5-linux-x86_64.rpm) *(22.7 MiB)* |
 | **Android (Recommended)** | Signed APK *(Public Beta)* | `arm64-v8a` | [vema-1.2.0-android-arm64-v8a.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-arm64-v8a.apk) *(61.3 MB)* |
 | **Android (32-bit)** | Signed APK *(Public Beta)* | `armeabi-v7a` | [vema-1.2.0-android-armeabi-v7a.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-armeabi-v7a.apk) *(59.1 MB)* |
 | **Android (x86_64)** | Signed APK *(Public Beta)* | `x86_64` | [vema-1.2.0-android-x86_64.apk](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/releases/download/v1.2.0-android-beta/vema-1.2.0-android-x86_64.apk) *(62.6 MB)* |
@@ -70,27 +70,27 @@ sudo snap install vema-bible
 **Debian / Ubuntu (`.deb`)**
 
 ```bash
-sudo apt install ./vema-1.2.4-linux-x86_64.deb
+sudo apt install ./vema-1.2.5-linux-x86_64.deb
 ```
 
 **Fedora / RHEL (`.rpm`)**
 
 ```bash
-sudo dnf install ./vema-1.2.4-linux-x86_64.rpm
+sudo dnf install ./vema-1.2.5-linux-x86_64.rpm
 ```
 
 **Any Linux distribution (`.AppImage`)**
 
 ```bash
-chmod +x vema-1.2.4-linux-x86_64.AppImage
-./vema-1.2.4-linux-x86_64.AppImage
+chmod +x vema-1.2.5-linux-x86_64.AppImage
+./vema-1.2.5-linux-x86_64.AppImage
 ```
 
 > [!TIP]
 > **AppImage FUSE fallback:** If the `.AppImage` fails to launch with a `libfuse.so.2` or FUSE error (common on newer Ubuntu/Debian releases or minimal systems), run it directly without FUSE:
 >
 > ```bash
-> ./vema-1.2.4-linux-x86_64.AppImage --appimage-extract-and-run
+> ./vema-1.2.5-linux-x86_64.AppImage --appimage-extract-and-run
 > ```
 >
 > Alternatively, install FUSE 2 (`sudo apt install libfuse2t64` on Ubuntu 24.04+, or `sudo apt install libfuse2` on older Debian/Ubuntu releases).
@@ -137,8 +137,8 @@ Requires **Android 7.0 (API 24) or newer**.
 - **Strong's Concordance & Lexicons:** Click any tagged word in `KJV+` to inspect **Strong's**, **Thayer's**, **Brown-Driver-Briggs (BDB)**, **Mounce**, or **Hitchcock's Bible Names**, including ranked concordance renderings.
 - **Cross-References:** Vote-ranked **OpenBible.info** cross-references filterable by testament and minimum votes, plus ephemeral cross-reference playback on Android.
 - **Ropes (Passage Mapping):** Build named, color-coded **Sequence** (step-by-step reading order) and **Network** (visual canvas with draggable cards and labeled arrows) verse collections.
-- **Notes & Word-Level Highlights:** Write verse- or chapter-level notes, highlight individual words across four color slots, filter/sort/search your notes, and export to **Markdown**, **JSON**, or full **`.vema` backups**.
-- **Supporter Perks:** Core study features are free offline. Supporters help fund ongoing development (including planned macOS releases) and unlock **Cloud Sync**, **Obsidian** & **Night Watch** built-in themes, and the **Custom Theme Editor** with live WCAG contrast checks.
+- **Notes & 8-Color Word-Level Highlights:** Write verse- or chapter-level notes, highlight individual words or verses across **8 color slots** (Cyan, Green, Blue, Purple, Yellow, Orange, Red, Pink), filter/sort/search your notes, and export to **Markdown**, **JSON**, or full **`.vema` backups**.
+- **100% Free Local App + Optional Cloud Sync:** Every Bible module, Ropes, Search, **all themes** (**Light**, **Dark**, **Evergreen**, **Obsidian**, **Night Watch**, and the **Custom Theme Editor** with live WCAG contrast checks), and manual `.vema` backups are free forever. Optional automatic **Cloud Sync** is **$4/month** or **$36/year (save 25%)** to cover live server and hosting costs.
 
 ## Keyboard Shortcuts
 
@@ -149,12 +149,13 @@ Requires **Android 7.0 (API 24) or newer**.
 | `Ctrl` + `T` | Switch translation |
 | `Ctrl` + `R` | Revisit reading history |
 | `Ctrl` + `F` | Search notes |
+| `1`–`8` | Apply highlight color slot `1`–`8` *(Cyan, Green, Blue, Purple, Yellow, Orange, Red, Pink)* |
 | `Ctrl` + `Z` / `Ctrl` + `Shift` + `Z` / `Ctrl` + `Y` | Undo / Redo *(Ropes, Highlights, Notes)* |
 | `Esc` / `Ctrl` + `Enter` | Close / Save in New Note dialog |
 
 ## Support and Feedback
 
-- **Support Vema Bible:** [Become a supporter on Gumroad](https://vemabible.gumroad.com/l/jllxh)
+- **Vema Cloud Sync:** [Subscribe on Gumroad ($4/month or $36/year)](https://vemabible.gumroad.com/l/jllxh)
 - **Video Tutorials:** [Watch walkthroughs on YouTube (@VemaBible)](https://www.youtube.com/@VemaBible)
 - **Email:** [vemasupport@gmail.com](mailto:vemasupport@gmail.com) *(or inside the app via `Ctrl` + `K` → Report a bug / Contact developer)*
 - **Issue Tracker:** [Open an issue on GitHub](https://github.com/Tedd151/VEMA-BIBLE-RELEASE/issues) for installation or runtime problems
